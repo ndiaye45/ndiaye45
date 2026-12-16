@@ -2,9 +2,9 @@
  "user": "ndiaye45",
  "from": "2025-12-14",
  "to": "2026-12-16",
- "total": 116,
- "active_days": 45,
- "current_streak": 1,
+ "total": 117,
+ "active_days": 46,
+ "current_streak": 2,
  "longest_streak": 23,
  "best_day": {
   "date": "2026-03-13",
@@ -23,7 +23,7 @@
   "2026-09": 0,
   "2026-10": 29,
   "2026-11": 52,
-  "2026-12": 13
+  "2026-12": 14
  },
  "days": [
   {
@@ -1863,8 +1863,8 @@
   },
   {
    "date": "2026-12-16",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 1
   }
  ]
 }
